@@ -1,0 +1,61 @@
+{
+  "results": [
+    {
+      "run": "MLP",
+      "params": 1707274,
+      "best_epoch": 6,
+      "val_acc": 53.14,
+      "test_acc": 52.06,
+      "changed_by_1_to_4px_pct": 54.18,
+      "train_seconds": 10.4
+    },
+    {
+      "run": "CNN",
+      "params": 620362,
+      "best_epoch": 8,
+      "val_acc": 75.84,
+      "test_acc": 75.81,
+      "changed_by_1_to_4px_pct": 33.61,
+      "train_seconds": 28.9
+    },
+    {
+      "run": "CNN + augmentation",
+      "params": 620362,
+      "best_epoch": 13,
+      "val_acc": 80.54,
+      "test_acc": 80.09,
+      "changed_by_1_to_4px_pct": 19.29,
+      "train_seconds": 30.5
+    },
+    {
+      "run": "CNN-GAP",
+      "params": 94538,
+      "best_epoch": 14,
+      "val_acc": 70.82,
+      "test_acc": 70.28,
+      "changed_by_1_to_4px_pct": 27.18,
+      "train_seconds": 28.3
+    },
+    {
+      "run": "CNN-GAP + augmentation",
+      "params": 94538,
+      "best_epoch": 15,
+      "val_acc": 70.68,
+      "test_acc": 69.81,
+      "changed_by_1_to_4px_pct": 18.41,
+      "train_seconds": 31.1
+    }
+  ],
+  "parameters": {
+    "conv_3x3_3to32": 896,
+    "dense_same_shape": 100696064,
+    "ratio": 112384
+  },
+  "epochs": 15,
+  "seed": 0,
+  "lr": 0.001,
+  "batch_size": 128,
+  "device": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "dry_run": false
+}

@@ -1,0 +1,63 @@
+{
+  "results": [
+    {
+      "model": "Small CNN, 32x32",
+      "setting": "FP32, NCHW",
+      "batch": 512,
+      "train": 30944,
+      "inference": 85271
+    },
+    {
+      "model": "Small CNN, 32x32",
+      "setting": "FP32, channels-last",
+      "batch": 512,
+      "train": 26757,
+      "inference": 75098
+    },
+    {
+      "model": "Small CNN, 32x32",
+      "setting": "FP16 mixed, NCHW",
+      "batch": 512,
+      "train": 47529,
+      "inference": 142781
+    },
+    {
+      "model": "Small CNN, 32x32",
+      "setting": "FP16 mixed, channels-last",
+      "batch": 512,
+      "train": 60280,
+      "inference": 163165
+    },
+    {
+      "model": "ResNet-18, 224x224",
+      "setting": "FP32, NCHW",
+      "batch": 64,
+      "train": 327,
+      "inference": 1054
+    },
+    {
+      "model": "ResNet-18, 224x224",
+      "setting": "FP32, channels-last",
+      "batch": 64,
+      "train": 268,
+      "inference": 795
+    },
+    {
+      "model": "ResNet-18, 224x224",
+      "setting": "FP16 mixed, NCHW",
+      "batch": 64,
+      "train": 657,
+      "inference": 2133
+    },
+    {
+      "model": "ResNet-18, 224x224",
+      "setting": "FP16 mixed, channels-last",
+      "batch": 64,
+      "train": 894,
+      "inference": 2501
+    }
+  ],
+  "device": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "cudnn": 92801
+}

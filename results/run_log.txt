@@ -1,0 +1,113 @@
+Part C: one 3x3 conv layer (3 -> 32 channels, 32x32 image): 896 parameters
+        dense layer with the same input and output sizes:   100,696,064 parameters (112,384x more)
+
+device: Tesla T4  train: 45000  validation: 5000  test: 10000
+  MLP                      epoch  1  train loss 1.657  val 45.3%
+  MLP                      epoch  2  train loss 1.444  val 48.5%
+  MLP                      epoch  3  train loss 1.340  val 50.3%
+  MLP                      epoch  4  train loss 1.252  val 51.6%
+  MLP                      epoch  5  train loss 1.168  val 52.4%
+  MLP                      epoch  6  train loss 1.093  val 53.1%
+  MLP                      epoch  7  train loss 1.018  val 52.4%
+  MLP                      epoch  8  train loss 0.946  val 52.5%
+  MLP                      epoch  9  train loss 0.882  val 52.4%
+  MLP                      epoch 10  train loss 0.819  val 52.4%
+  MLP                      epoch 11  train loss 0.741  val 52.6%
+  MLP                      epoch 12  train loss 0.692  val 53.0%
+  MLP                      epoch 13  train loss 0.636  val 53.1%
+  MLP                      epoch 14  train loss 0.598  val 52.1%
+  MLP                      epoch 15  train loss 0.537  val 52.4%
+MLP: test 52.1%, prediction changes under a 1-4 px shift for 54.2% of test images, 10 s
+  CNN                      epoch  1  train loss 1.417  val 60.2%
+  CNN                      epoch  2  train loss 1.005  val 64.7%
+  CNN                      epoch  3  train loss 0.816  val 70.2%
+  CNN                      epoch  4  train loss 0.688  val 72.7%
+  CNN                      epoch  5  train loss 0.582  val 74.0%
+  CNN                      epoch  6  train loss 0.487  val 75.6%
+  CNN                      epoch  7  train loss 0.395  val 75.0%
+  CNN                      epoch  8  train loss 0.311  val 75.8%
+  CNN                      epoch  9  train loss 0.247  val 73.6%
+  CNN                      epoch 10  train loss 0.189  val 75.0%
+  CNN                      epoch 11  train loss 0.135  val 74.0%
+  CNN                      epoch 12  train loss 0.111  val 74.7%
+  CNN                      epoch 13  train loss 0.094  val 74.7%
+  CNN                      epoch 14  train loss 0.081  val 74.5%
+  CNN                      epoch 15  train loss 0.080  val 75.0%
+CNN: test 75.8%, prediction changes under a 1-4 px shift for 33.6% of test images, 29 s
+  CNN + augmentation       epoch  1  train loss 1.564  val 56.7%
+  CNN + augmentation       epoch  2  train loss 1.195  val 63.7%
+  CNN + augmentation       epoch  3  train loss 1.031  val 67.8%
+  CNN + augmentation       epoch  4  train loss 0.925  val 70.7%
+  CNN + augmentation       epoch  5  train loss 0.844  val 73.9%
+  CNN + augmentation       epoch  6  train loss 0.789  val 73.6%
+  CNN + augmentation       epoch  7  train loss 0.746  val 76.4%
+  CNN + augmentation       epoch  8  train loss 0.711  val 75.8%
+  CNN + augmentation       epoch  9  train loss 0.675  val 77.3%
+  CNN + augmentation       epoch 10  train loss 0.642  val 78.1%
+  CNN + augmentation       epoch 11  train loss 0.622  val 79.4%
+  CNN + augmentation       epoch 12  train loss 0.597  val 79.9%
+  CNN + augmentation       epoch 13  train loss 0.580  val 80.5%
+  CNN + augmentation       epoch 14  train loss 0.559  val 80.0%
+  CNN + augmentation       epoch 15  train loss 0.545  val 77.7%
+CNN + augmentation: test 80.1%, prediction changes under a 1-4 px shift for 19.3% of test images, 31 s
+  CNN-GAP                  epoch  1  train loss 1.735  val 43.3%
+  CNN-GAP                  epoch  2  train loss 1.436  val 50.7%
+  CNN-GAP                  epoch  3  train loss 1.290  val 55.6%
+  CNN-GAP                  epoch  4  train loss 1.182  val 59.0%
+  CNN-GAP                  epoch  5  train loss 1.108  val 61.7%
+  CNN-GAP                  epoch  6  train loss 1.049  val 64.0%
+  CNN-GAP                  epoch  7  train loss 0.999  val 63.5%
+  CNN-GAP                  epoch  8  train loss 0.957  val 60.4%
+  CNN-GAP                  epoch  9  train loss 0.925  val 67.3%
+  CNN-GAP                  epoch 10  train loss 0.889  val 67.0%
+  CNN-GAP                  epoch 11  train loss 0.858  val 68.6%
+  CNN-GAP                  epoch 12  train loss 0.826  val 70.5%
+  CNN-GAP                  epoch 13  train loss 0.797  val 70.1%
+  CNN-GAP                  epoch 14  train loss 0.768  val 70.8%
+  CNN-GAP                  epoch 15  train loss 0.743  val 70.8%
+CNN-GAP: test 70.3%, prediction changes under a 1-4 px shift for 27.2% of test images, 28 s
+  CNN-GAP + augmentation   epoch  1  train loss 1.779  val 42.9%
+  CNN-GAP + augmentation   epoch  2  train loss 1.517  val 49.8%
+  CNN-GAP + augmentation   epoch  3  train loss 1.378  val 50.8%
+  CNN-GAP + augmentation   epoch  4  train loss 1.286  val 56.5%
+  CNN-GAP + augmentation   epoch  5  train loss 1.206  val 59.5%
+  CNN-GAP + augmentation   epoch  6  train loss 1.149  val 61.9%
+  CNN-GAP + augmentation   epoch  7  train loss 1.114  val 62.5%
+  CNN-GAP + augmentation   epoch  8  train loss 1.069  val 63.1%
+  CNN-GAP + augmentation   epoch  9  train loss 1.033  val 66.3%
+  CNN-GAP + augmentation   epoch 10  train loss 1.006  val 66.2%
+  CNN-GAP + augmentation   epoch 11  train loss 0.967  val 68.0%
+  CNN-GAP + augmentation   epoch 12  train loss 0.943  val 69.4%
+  CNN-GAP + augmentation   epoch 13  train loss 0.923  val 69.8%
+  CNN-GAP + augmentation   epoch 14  train loss 0.891  val 69.4%
+  CNN-GAP + augmentation   epoch 15  train loss 0.872  val 70.7%
+CNN-GAP + augmentation: test 69.8%, prediction changes under a 1-4 px shift for 18.4% of test images, 31 s
+
+Part A: test accuracy by horizontal shift (pixels)
+run                             0      1      2      3      4      5      6      7      8
+MLP                          52.1   50.3   47.7   44.3   40.8   37.0   33.4   30.9   28.5
+CNN                          75.8   75.4   72.6   70.2   66.1   61.5   55.2   51.5   45.3
+CNN + augmentation           80.1   79.7   79.1   78.5   77.1   75.5   71.9   68.8   65.3
+CNN-GAP                      70.3   69.7   67.8   66.8   65.4   62.8   60.4   57.0   54.7
+CNN-GAP + augmentation       69.8   69.3   69.2   69.0   68.4   67.4   66.3   63.7   62.5
+
+Part A: consistency with the unshifted prediction, horizontal shift (pixels)
+MLP                         100.0   80.8   68.6   59.4   51.9   45.5   40.3   36.2   32.0
+CNN                         100.0   89.3   82.7   78.3   73.3   67.1   59.6   55.3   48.6
+CNN + augmentation          100.0   92.2   90.7   88.0   86.8   83.0   78.8   75.1   71.3
+CNN-GAP                     100.0   90.4   86.8   83.0   81.3   76.9   73.0   67.0   65.2
+CNN-GAP + augmentation      100.0   92.5   91.0   88.6   88.2   83.8   79.8   74.8   73.9
+saved results_shift.json, shift_curves.csv and history_shift.csv
+
+Part B: images per second on Tesla T4 (random data)
+  Small CNN, 32x32     FP32, NCHW                  train   30,944   inference   85,271
+  Small CNN, 32x32     FP32, channels-last         train   26,757   inference   75,098
+  Small CNN, 32x32     FP16 mixed, NCHW            train   47,529   inference  142,781
+  Small CNN, 32x32     FP16 mixed, channels-last   train   60,280   inference  163,165
+  ResNet-18, 224x224   FP32, NCHW                  train      327   inference    1,054
+  ResNet-18, 224x224   FP32, channels-last         train      268   inference      795
+  ResNet-18, 224x224   FP16 mixed, NCHW            train      657   inference    2,133
+  ResNet-18, 224x224   FP16 mixed, channels-last   train      894   inference    2,501
+
+saved results_speed.json
+Tesla T4, torch 2.14.1+cu130, 1804 s total

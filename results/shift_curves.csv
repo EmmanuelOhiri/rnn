@@ -1,0 +1,91 @@
+run,direction,shift_px,test_acc,consistency
+MLP,horizontal,0,52.06,100.0
+MLP,horizontal,1,50.34,80.77
+MLP,horizontal,2,47.74,68.63
+MLP,horizontal,3,44.31,59.41
+MLP,horizontal,4,40.79,51.9
+MLP,horizontal,5,36.99,45.53
+MLP,horizontal,6,33.37,40.29
+MLP,horizontal,7,30.87,36.19
+MLP,horizontal,8,28.49,32.01
+MLP,diagonal,0,52.06,100.0
+MLP,diagonal,1,47.91,71.71
+MLP,diagonal,2,42.29,56.11
+MLP,diagonal,3,35.93,44.02
+MLP,diagonal,4,28.41,33.49
+MLP,diagonal,5,23.4,27.29
+MLP,diagonal,6,19.96,22.95
+MLP,diagonal,7,17.93,20.51
+MLP,diagonal,8,16.38,18.31
+CNN,horizontal,0,75.81,100.0
+CNN,horizontal,1,75.44,89.31
+CNN,horizontal,2,72.56,82.68
+CNN,horizontal,3,70.2,78.28
+CNN,horizontal,4,66.08,73.35
+CNN,horizontal,5,61.46,67.07
+CNN,horizontal,6,55.21,59.63
+CNN,horizontal,7,51.52,55.31
+CNN,horizontal,8,45.26,48.65
+CNN,diagonal,0,75.81,100.0
+CNN,diagonal,1,74.7,84.81
+CNN,diagonal,2,69.22,75.73
+CNN,diagonal,3,63.52,67.98
+CNN,diagonal,4,55.15,58.46
+CNN,diagonal,5,46.12,48.48
+CNN,diagonal,6,36.89,38.56
+CNN,diagonal,7,31.64,32.1
+CNN,diagonal,8,26.25,26.66
+CNN + augmentation,horizontal,0,80.09,100.0
+CNN + augmentation,horizontal,1,79.74,92.21
+CNN + augmentation,horizontal,2,79.1,90.66
+CNN + augmentation,horizontal,3,78.46,88.04
+CNN + augmentation,horizontal,4,77.14,86.78
+CNN + augmentation,horizontal,5,75.51,82.95
+CNN + augmentation,horizontal,6,71.89,78.82
+CNN + augmentation,horizontal,7,68.83,75.11
+CNN + augmentation,horizontal,8,65.35,71.35
+CNN + augmentation,diagonal,0,80.09,100.0
+CNN + augmentation,diagonal,1,79.27,90.12
+CNN + augmentation,diagonal,2,78.34,86.79
+CNN + augmentation,diagonal,3,76.39,83.09
+CNN + augmentation,diagonal,4,73.65,80.2
+CNN + augmentation,diagonal,5,69.58,73.89
+CNN + augmentation,diagonal,6,59.98,63.1
+CNN + augmentation,diagonal,7,48.71,51.16
+CNN + augmentation,diagonal,8,42.48,45.07
+CNN-GAP,horizontal,0,70.28,100.0
+CNN-GAP,horizontal,1,69.69,90.36
+CNN-GAP,horizontal,2,67.84,86.75
+CNN-GAP,horizontal,3,66.84,82.99
+CNN-GAP,horizontal,4,65.36,81.34
+CNN-GAP,horizontal,5,62.84,76.93
+CNN-GAP,horizontal,6,60.4,73.02
+CNN-GAP,horizontal,7,56.95,67.03
+CNN-GAP,horizontal,8,54.73,65.16
+CNN-GAP,diagonal,0,70.28,100.0
+CNN-GAP,diagonal,1,69.06,85.85
+CNN-GAP,diagonal,2,64.33,77.31
+CNN-GAP,diagonal,3,59.57,69.65
+CNN-GAP,diagonal,4,53.96,62.5
+CNN-GAP,diagonal,5,48.37,55.15
+CNN-GAP,diagonal,6,40.69,45.43
+CNN-GAP,diagonal,7,33.17,37.2
+CNN-GAP,diagonal,8,28.72,32.93
+CNN-GAP + augmentation,horizontal,0,69.81,100.0
+CNN-GAP + augmentation,horizontal,1,69.26,92.46
+CNN-GAP + augmentation,horizontal,2,69.2,91.0
+CNN-GAP + augmentation,horizontal,3,68.95,88.61
+CNN-GAP + augmentation,horizontal,4,68.43,88.23
+CNN-GAP + augmentation,horizontal,5,67.4,83.84
+CNN-GAP + augmentation,horizontal,6,66.31,79.82
+CNN-GAP + augmentation,horizontal,7,63.69,74.81
+CNN-GAP + augmentation,horizontal,8,62.52,73.88
+CNN-GAP + augmentation,diagonal,0,69.81,100.0
+CNN-GAP + augmentation,diagonal,1,68.64,89.04
+CNN-GAP + augmentation,diagonal,2,68.1,85.89
+CNN-GAP + augmentation,diagonal,3,67.38,82.57
+CNN-GAP + augmentation,diagonal,4,66.07,80.21
+CNN-GAP + augmentation,diagonal,5,62.7,73.73
+CNN-GAP + augmentation,diagonal,6,57.53,63.72
+CNN-GAP + augmentation,diagonal,7,47.89,52.16
+CNN-GAP + augmentation,diagonal,8,43.07,46.73
